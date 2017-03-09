@@ -11,7 +11,7 @@
 
 Go to https://git.autodesk.com/gameware/stingray-plugin and fork the repo on the `master` branch.
 
-![image](https://media.git.autodesk.com/user/609/files/67921a60-f8a0-11e6-8531-16e0fe805eb2)
+![image](https://cloud.githubusercontent.com/assets/4054655/23757119/ee53e8a2-04b3-11e7-9fa5-e1f19e223fc9.png)
 
 Or clone it:
 
@@ -19,9 +19,9 @@ Or clone it:
 
 In order to create our sample project later, we'll open the sample project provided by default with the stingray-plugin example right now so while it compiles, I'll explain a few things.
 
-![image](https://media.git.autodesk.com/user/609/files/54cabed6-f8e7-11e6-854f-71b3591d735f)
+![image](https://cloud.githubusercontent.com/assets/4054655/23757131/f5e97e1a-04b3-11e7-99a2-d1e9040b0de2.png)
 
-![image](https://media.git.autodesk.com/user/609/files/5e107aa8-f8e7-11e6-8d08-eaaafef61812)
+![image](https://cloud.githubusercontent.com/assets/4054655/23757166/0ad13ad4-04b4-11e7-89c3-1f3fc10b579c.png)
 
 So initially our structure looks like:
 
@@ -52,7 +52,7 @@ Now you have a basic Stingray plugin compiled and ready to be loaded. Just so yo
 
 In the end our plugin folder structure will look like:
 
-![image](https://media.git.autodesk.com/user/609/files/6e8d2900-f8ea-11e6-88b5-ccd280cfd9bf)
+![image](https://cloud.githubusercontent.com/assets/4054655/23757178/18ca88ac-04b4-11e7-955b-5bd8a5c1f8ad.png)
 
 # Give it a name
 
@@ -368,7 +368,7 @@ menus = [
 
 This menu extension will add a menu item under the Window root menu item.
 
-![image](https://media.git.autodesk.com/user/609/files/4601a55e-f8e7-11e6-9a12-7a9d7ec9d5b9)
+![image](https://cloud.githubusercontent.com/assets/4054655/23757209/28a423c8-04b4-11e7-8a25-7dc6f15a514b.png)
 
 Now let's open debugger tools using **CTRL+F12**, so we can catch and debug any occurring errors while developing that view.
 
@@ -546,7 +546,7 @@ We can also search for new Giphy using the search box.
 
 At this point we should be seeing something like:
 
-![image](https://media.git.autodesk.com/user/609/files/a2599b60-f8a4-11e6-9030-79314e45757f)
+![image](https://cloud.githubusercontent.com/assets/4054655/23757233/34c25094-04b4-11e7-8b64-43b908e92993.png)
 
 ## Download and extract GIF frames
 
@@ -938,7 +938,7 @@ editor_metadata = {
 
 At this point, if you drag the TV in a level, you should see in the property editor the editable fields:
 
-![image](https://media.git.autodesk.com/user/609/files/77efc6d6-f8e7-11e6-9995-3e1e5c5450ec)
+![image](https://cloud.githubusercontent.com/assets/4054655/23757288/58ab3926-04b4-11e7-93bf-3826bae6c250.png)
 
 Ok our TV looks good at this point.
 
@@ -946,7 +946,7 @@ Ok our TV looks good at this point.
 
 Let's tweak the screen material a bit to get:
 
-![image](https://media.git.autodesk.com/user/609/files/8385ba96-f8e7-11e6-9fdb-4fe9b407b4b5)
+![image](https://cloud.githubusercontent.com/assets/4054655/23757297/6293fed2-04b4-11e7-83f4-4c6982de08db.png)
 
 # GIF Importer
 
@@ -1535,7 +1535,7 @@ resources = [ { path = "giphy_resources" } ]
 
 From now on, our Giphy TV will be available for all project. The folder is now a mapped folder and can be shown in the asset browser by enabling `Show mapped folders`.
 
-![image](https://media.git.autodesk.com/user/609/files/912d5e6a-f8e7-11e6-9495-1a82028d3d0b)
+![image](https://cloud.githubusercontent.com/assets/4054655/23757323/7766768c-04b4-11e7-9707-046542c5bf5f.png)
 
 ## Project extension
 
@@ -1550,7 +1550,7 @@ templates = [
 
 We should now be able to create new instances of our sample project from the project manager.
 
-![image](https://media.git.autodesk.com/user/609/files/a8621b3e-f8e7-11e6-9ed6-7db42729b3b5)
+![image](https://cloud.githubusercontent.com/assets/4054655/23757356/96313174-04b4-11e7-98ad-3531a32cce66.png)
 
 # Build It!
 
