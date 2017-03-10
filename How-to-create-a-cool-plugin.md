@@ -9,13 +9,13 @@
 
 # Fork it!
 
-Go to https://git.autodesk.com/gameware/stingray-plugin and fork the repo on the `master` branch.
+Go to https://github.com/AutodeskGames/stingray-plugin and fork the repo on the `master` branch.
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23757119/ee53e8a2-04b3-11e7-9fa5-e1f19e223fc9.png)
 
 Or clone it:
 
-> git clone git@git.autodesk.com:gameware/stingray-plugin.git giphy-plugin
+> git clone git@github.com/AutodeskGames/stingray-plugin.git giphy-plugin
 
 In order to create our sample project later, we'll open the sample project provided by default with the stingray-plugin example right now so while it compiles, I'll explain a few things.
 
