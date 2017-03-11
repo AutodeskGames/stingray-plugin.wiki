@@ -17,13 +17,15 @@ Or clone it:
 
 > git clone git@github.com/AutodeskGames/stingray-plugin.git giphy-plugin
 
-In order to create our sample project later, we'll open the sample project provided by default with the stingray-plugin example right now so while it compiles, I'll explain a few things.
+In order to create our sample project later, we'll open the sample project provided by default with the stingray-plugin example right now, so while it compiles, I'll explain a few things.
+
+Open the project manager and add an existing project. Select the plugin sample shown below.
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23757131/f5e97e1a-04b3-11e7-99a2-d1e9040b0de2.png)
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23757166/0ad13ad4-04b4-11e7-89c3-1f3fc10b579c.png)
 
-So initially our structure looks like:
+While our project is loading, lets look at the plugin folder structure.
 
 -   `editor`: Proposed folder to put editor native extension source code. (i.e. C/C++ plugin sources)
 -   `engine`: Proposed folder to put engine native extension source code. (i.e. C/C++ plugin sources)
@@ -32,11 +34,11 @@ So initially our structure looks like:
 
 # Build the plugin
 
-Open a shell on the Stingray plugin repo.
+Open a shell in the Stingray plugin repo and run the following command:
 
 > ./make.rb
 
-Notice that `make.rb` downloaded some extra stuff for you, such as some CMake scripts, extra tools and the Stingray plugin SDK. Ain't that great?
+Notice that `make.rb` downloaded some extra stuff for you, such as some CMake scripts, a few extra ruby tools and the Stingray plugin SDK. Ain't that great?
 
 Now our plugin folder structure looks like:
 
@@ -50,17 +52,17 @@ Now our plugin folder structure looks like:
 
 Now you have a basic Stingray plugin compiled and ready to be loaded. Just so you know, it won't do much yet.
 
-In the end our plugin folder structure will look like:
+At the end of this tutorial, the plugin folder structure will look like:
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23757178/18ca88ac-04b4-11e7-955b-5bd8a5c1f8ad.png)
 
 # Give it a name
 
-Before we go wild and try to load the plugin, let's give it a name. How do we do that? Simple, take your best text editor and editor the plugin descriptor. But first, let's rename the file `plugin/stingray-example.plugin` to `plugin/giphy.plugin`. Now open that file in your favorite editor.
+Before we go wild and try to load the plugin, let's give it a name. How do we do that? Simple! Take your best text editor and editor the plugin descriptor. But first, let's rename the file `plugin/example.stingray_plugin` to `plugin/giphy.stingray_plugin`. Now open that file in your favorite editor.
 
 ## What is a plugin descriptor?
 
-A plugin descriptor, describe your plugin intentions. It tells the user what it is and what is can do thought plugin extensions.
+A plugin descriptor, describe your plugin intentions. It tells the user what it is and what is can do through plugin extensions.
 
 Let's look at an example:
 
@@ -123,8 +125,8 @@ extensions = {
             paths = {
                 win32 = {
                     dev = "binaries/engine/win64/dev/engine_plugin_w64_dev.dll"
-                    debug = "binaries/engine/win64/dev/engine_plugin_w64_debug.dll"
-                    release = "binaries/engine/win64/dev/engine_plugin_w64_release.dll"
+                    debug = "binaries/engine/win64/debug/engine_plugin_w64_debug.dll"
+                    release = "binaries/engine/win64/release/engine_plugin_w64_release.dll"
                 }
             }
         }
@@ -163,7 +165,7 @@ A platform provide built-in systems that does specific things, such as, loading 
 
 A **plugin** adds new workflows to an application. A system should be able to work without any plugin.
 
-An extension, extend existing systems. As an example, a platform can provide menu support, so as an extension, a plugin developer should be able to add new menu item using menu extensions.
+An extension extends existing systems and other plugins. As an example, a platform can provide menu support, so as an extension, a plugin developer should be able to add new menu item using plugin menu extensions. To define any plugin extensions, you simply add extension declaration to the plugin descriptors `extensions` fields.
 
 # Giphy?
 
@@ -189,7 +191,21 @@ Ok, we have our plugin descriptor ready for business. Now lets start by creating
 
 ## Basic viewer
 
-First let's start with a basic viewer. To add a view extension, add this to your plugin descriptor:
+First let's start with a basic viewer. To do so, we will declare a view extension in the plugin descriptor. Open the plugin descriptor in a text editor and add the follow view extension in the `views` `extensions`.
+
+Every extension type will be defined under the `extensions` field with the _plural_ extension type name. Every extension type blocks is an enumeration (i.e. an `array`) of extension declarations. 
+
+So for `views`, you add in `extensions` the following.
+
+```
+extensions = {
+    views = [
+        { /* view extension declaration */ }
+    ]
+}
+```
+
+So lets define the Giphy viewer as a panel view like so.
 
 ```
 // Define the Giphy viewer view.
@@ -198,8 +214,11 @@ views = [
 ]
 ```
 
-Then start with this simple JavaScript view module:
+For more information on view declaration see, <http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_views_and_dialogs_html>.
 
+Then start with this simple JavaScript view module. At the same level as the plugin descriptor, create a new file named `giphy-viewer.js`.
+
+#### `giphy-viewer.js`
 ```js
 define(function (require) {
     'use strict';
@@ -357,7 +376,7 @@ At this point we should have a view that works but doesn't do much.
 
 Let's add something to open up that view, so we can see what is going on.
 
-To do so, we'll add a menu extension:
+To do so, by adding a [menu extension](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_menus_html):
 
 ```
 // Define a menu item that will open the Giphy viewer.
@@ -370,9 +389,9 @@ This menu extension will add a menu item under the Window root menu item.
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23757209/28a423c8-04b4-11e7-8a25-7dc6f15a514b.png)
 
-Now let's open debugger tools using **CTRL+F12**, so we can catch and debug any occurring errors while developing that view.
+Once your view is open, open the debugger tools using **CTRL+F12**, so we can catch and debug any occurring errors while developing that view. The dev tools are really useful to see any debugging messages or thrown exceptions.
 
-Let's construct some widgets:
+Let's construct some widgets. In the viewer constructor, add the following.
 
 ```js
 // Construct view elements:
@@ -419,7 +438,7 @@ this.giphyListView = GiphyViewer.createListView(() => this.giphies, [
 ]);
 ```
 
-Render them using mithril:
+Render them using mithril by editing the render method of the viewer.
 
 ```js
 render () {
