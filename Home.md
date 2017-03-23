@@ -15,3 +15,4 @@ You can find here some information about how to create Stingray plugins and few 
 
 ### Stingray Tools and Resources
 * [Stingray Lua Debugger](https://github.com/jschmidt42/stingray-vscode-debugger)
+* [Autodesk Stingray Online Assets](https://gamedev.autodesk.com/stingray/plugins)
