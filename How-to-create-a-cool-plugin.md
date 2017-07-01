@@ -576,7 +576,7 @@ Now that we have a way to list Giphy it would be nice if we could take a Giphy,
 
 We'll be using stb to load GIF and save all frames as individual PNG files.
 
-To do so, we'll need to update the editor CMake script.
+To do so, we'll need to update the editor CMake script located at `editor/native/CMakeLists.txt`.
 
 Fetch stb using CMake ExternalProject macro
 ```cmake
@@ -878,7 +878,7 @@ default_startup_level = "sample"
 description = "Create a sample project that demonstrates the usages of the Stingray Giphy plugin."
 libraries = {}
 reverse_forward_axis = true
-version = "1.8.0.0"
+version = "1.9.0.0"
 ```
 
 Everyone love thumbnails, let's get a thumbnail for this project:
@@ -906,7 +906,7 @@ First, create a sub folder `giphy_resources` under `plugin/sample_project`.
 
 Drag this [FBX](https://autodesk.box.com/s/t8u631jdpuksxkfofj2byir6lzc64cot) in `giphy_resources`.
 
-Let's add some unit script data in order to be able to edit some field in the editor for this resource in the editor.
+Let's add some unit script data in order to be able to edit some field in the editor for this resource in the editor. Open the `.unit` file that was added when we dragged the FBX file in your text editor. Add the following:
 
 We want the user be able to specify which `giphy_resource` to be shown on which `giphy_mesh_index` for a given `giphy_material_slot_name`.
 
@@ -955,7 +955,7 @@ editor_metadata = {
 }
 ```
 
-At this point, if you drag the TV in a level, you should see in the property editor the editable fields:
+At this point, if you drag the TV in a level, you should see in the property editor the editable fields. Note that in the screenshot below the resource `giphy_resources/stingray` has been selected, we'll add this resource later:
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23757288/58ab3926-04b4-11e7-93bf-3826bae6c250.png)
 
@@ -963,7 +963,7 @@ Ok our TV looks good at this point.
 
 ## Screen material
 
-Let's tweak the screen material a bit to get:
+Let's tweak the screen material a bit so it's like this the image below. Important: Be sure to click on the Sample Texture node and rename its Sampler `Slot Name` to be `color_map`. We'll reference this later to update the texture as we animate the gif frames.
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23757297/6293fed2-04b4-11e7-83f4-4c6982de08db.png)
 
@@ -1055,7 +1055,7 @@ In order to see our Giphy in the engine we need to instruct the engine how to co
 
 Again, let's make sure our Visual Studio projects are up-to-date.
 
-Since this will also depends on stb, we need to update our CMake script:
+Since this will also depends on stb, we need to update the our CMake script `engine/CMakeLists.txt`:
 
 ```cmake
 
@@ -1539,7 +1539,7 @@ At this point we should be able to download as many Giphy as we want, compile th
 To wrap our work, let's define a resource extension that will share the `giphy_resources` for all project that
 loads the Giphy plugin.
 
-To do so, move `plugin/sample_project/giphy_sources` to `plugin/giphy_resources`.
+To do so, move `plugin/sample_project/giphy_resources` to `plugin/giphy_resources`.
 
 Add a security token file in this folder named `.stingray-asset-server-directory`. It can be empty.
 
