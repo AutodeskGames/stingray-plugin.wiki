@@ -963,7 +963,9 @@ Ok our TV looks good at this point.
 
 ## Screen material
 
-Let's tweak the screen material a bit so it's like this the image below. Important: Be sure to click on the Sample Texture node and rename its Sampler `Slot Name` to be `color_map`. We'll reference this later to update the texture as we animate the gif frames.
+First, make the screen material unique which will allow you to edit it. Second, let's tweak the screen material a bit so it's like the image below. You can remove the default screen graph and then add the following objects by right-clicking: `add/Vertex Inputs/Texcoord/Texcoord0`, `add/Vertex Inputs/Math/Multiply`, `add/Sampling/Sample Texture`, `add/Output/Unlit Base`. 
+
+Important: Be sure to click on the Sample Texture node and rename its Sampler Slot Name to be "color_map". We'll reference this later to update the texture as we animate the gif frames.
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23757297/6293fed2-04b4-11e7-83f4-4c6982de08db.png)
 
