@@ -42,6 +42,22 @@ You can now start your Stingray Editor build and install the plugin at `./plugin
 
 At this stage, you probably want to rename a few things to give a personality to your plugin. I suggest you look at [how to create a cool plugin demo](https://github.com/AutodeskGames/stingray-plugin/wiki/How-to-create-a-cool-plugin) for how this is done.
 
+Then I suggest you create a GitHub repo somewhere and push what you've done so far.
+
+First let's rename the stingray-plugin `origin` to `upstream`.
+
+> git remote rename origin upstream
+
+Now add the remote url of your new origin, i.e.
+
+> git remote add origin https://github.com/jschmidt42/giphy-plugin.git
+
+Replace `https://github.com/jschmidt42/giphy-plugin.git` with your repo url.
+
+And finally push what you have so far:
+
+> git push -u origin master
+
 Once you renamed a few things, let your creativity and fingers guide your through a wonderful and exciting experience...
 
 _Have fun that is the most important_
@@ -52,7 +68,7 @@ Stingray is an interactive engine (and an editor) allowing a user to author game
 
 ## Documentation resources
 
-- [Stingray SDK ](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_introduction_html)
+- [Stingray SDK](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_introduction_html)
 - [Ways to extend stingray](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extensibility_options_html)
 - [Format of the Stingray plugin descriptor](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_define_a_plugin_html)
 
@@ -66,9 +82,8 @@ Stingray is an interactive engine (and an editor) allowing a user to author game
 
 ### Lua Development 
 - Official [Stingray Lua documentation](http://help.autodesk.com/view/Stingray/ENU/?guid=__lua_ref_index_html)
-- For developping and debugging Lua code (both engine and editor) we suggest you use [Visual Code](https://code.visualstudio.com/) with the [StingrayDebugger](https://marketplace.visualstudio.com/items?itemName=jschmidt42.stingray-debug) extension.
+- For developping and debugging Lua code (both engine and editor) we suggest you use [Visual Code](https://code.visualstudio.com/) with the [Stingray Debugger](https://marketplace.visualstudio.com/items?itemName=jschmidt42.stingray-debug) extension.
 - Nice Lua [Cheat sheet](https://github.com/lochrist/DocHoliday/blob/master/lua_cheatsheet.md).
-
 
 ## Plugins ideas
 
@@ -100,12 +115,35 @@ Here are the instruction to install any of the plugins described below:
 
 ![pm](img/thunderstorm-installed.png)
 
-
 ### Singray Plugin API Samples
 
 This [repository](https://github.com/AutodeskGames/stingray-plugin-api-samples) contains a lot of different plugin examples. You should download or clone this repository and look at some of the examples.
 
-#### Noteworthy examples
+### Noteworthy examples
+
+#### Giphy
+
+The giphy plugin is a fun plugin that adds to the editor a views to download giphy images from the data giphy web service and allow the user to import them into a project to play them back at runtime on a nice unit resembling to a TV.
+
+![giphy scrneeshot]()
+
+Here's the tutorial to create that plugin your self <https://github.com/AutodeskGames/stingray-plugin/wiki/How-to-create-a-cool-plugin>.
+
+You can also take a peek at this GitHub repo that did the job for you to assemble everything.
+
+<https://github.com/jschmidt42/giphy-plugin>
+
+#### HTML5
+
+Render HTML5 views in Stingray. The engine plugin uses [CEF](https://bitbucket.org/chromiumembedded/cef) to render HTML5 content to texture buffers. Once the texture buffers are generated, the render resource is assigned to the view's material `html5_texture` slot.
+
+<https://github.com/jschmidt42/stingray-html5>
+
+![image](https://cloud.githubusercontent.com/assets/4054655/23341516/1062bbda-fc17-11e6-807f-11dd64628d52.png)
+
+![image](https://cloud.githubusercontent.com/assets/4054655/23341454/023683da-fc16-11e6-9785-f7e64f8d0682.png)
+
+![image](https://cloud.githubusercontent.com/assets/4054655/23341459/144ed0c2-fc16-11e6-8707-c3857a3e4644.png)
 
 - Viewport Examples
 
