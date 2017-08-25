@@ -12,7 +12,7 @@ If you want your plug-in to include C/C++ libraries that extend the editor or th
 
 ## Step 2 - Get a developer build of Stingray 1.9
 
-You can find an official build of Stingray v1.9.1469 at the following location <http://todo jo box.com>
+You can find an official build of Stingray v1.9.1469 at the following location <https://autodesk.box.com/shared/static/iaeqrqzs625fy9thmxk7mrwulck2cc9o.zip>
 
 You can also grab a smaller developer build that doesn't include CLIC and all mobile platform engines. This build is ideal if you wish to do everything on PC for PC. Otherwise you should grab the official build above.
 
@@ -20,7 +20,7 @@ You can also grab a smaller developer build that doesn't include CLIC and all mo
 
 If you want to build your own version of Stingray you can follow the instructions on the README page at <https://git.autodesk.com/gameware/stingray/tree/1.9.1494.0>.
 
-## Step 3 - Clone [stingray-plugin](https://github.com/AutodeskGames/stingray-plugin)
+## Step 3 - Clone the Stingray Plugin repo
 
 Ready to change the world!?
 
