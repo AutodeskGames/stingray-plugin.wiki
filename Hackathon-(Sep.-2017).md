@@ -117,25 +117,19 @@ Here are the instruction to install any of the plugins described below:
 
 ![pm](img/thunderstorm-installed.png)
 
-### Singray Plugin API Samples
-
-This [repository](https://github.com/AutodeskGames/stingray-plugin-api-samples) contains a lot of different plugin examples. You should download or clone this repository and look at some of the examples.
-
-### Noteworthy examples
-
-#### Giphy
+### Giphy
 
 The giphy plugin is a fun plugin that adds to the editor a views to download giphy images from the data giphy web service and allow the user to import them into a project to play them back at runtime on a nice unit resembling to a TV.
 
 ![TODO giphy scrneeshot](http://TODO.com/j.peg)
 
-Here's the tutorial to create that plugin your self <https://github.com/AutodeskGames/stingray-plugin/wiki/How-to-create-a-cool-plugin>.
+Here's the tutorial to create that plugin yourself <https://github.com/AutodeskGames/stingray-plugin/wiki/How-to-create-a-cool-plugin>.
 
 You can also take a peek at this GitHub repo that did the job for you to assemble everything.
 
 <https://github.com/jschmidt42/giphy-plugin>
 
-#### HTML5
+### HTML5
 
 Render HTML5 views in Stingray. The engine plugin uses [CEF](https://bitbucket.org/chromiumembedded/cef) to render HTML5 content to texture buffers. Once the texture buffers are generated, the render resource is assigned to the view's material `html5_texture` slot.
 
@@ -147,19 +141,50 @@ Render HTML5 views in Stingray. The engine plugin uses [CEF](https://bitbucket.o
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23341459/144ed0c2-fc16-11e6-8707-c3857a3e4644.png)
 
-#### TODO: Viewport Examples
+### Singray Plugin API Samples
 
-#### TODO: Jo Massot: Git
+This [repository](https://github.com/AutodeskGames/stingray-plugin-api-samples) contains a lot of different plugin examples. You should download or clone this repository and look at some of the examples.
 
-#### TODO: SEB Thunderstorm
+#### Noteworthy examples
 
-#### TODO: [Stingray Clouds](https://github.com/greje656/clouds) 
+- `viewport_extension` : this example showcase how to create an editor tool with an embedded viewport. You can code all the viewport interaction using the Lua API.
 
-  <img src="https://github.com/greje656/clouds/blob/master/thumbnail.png" width="64">
+![vp](img/viewport-extension.png)
 
-#### TODO: PC Level editing utilities
+See the [viewport extension](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_viewports_html) documentation for more information.
 
-#### TODO: SEB https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/flow_nodes_sample_plugin
+- `mesh_import` : this example shows how to create a custom Stingray Importer. You will be able to add a new file extension support. This example adds support for `.obj` file.
 
-#### TODO: Viewport extension
+![obj](img/obj-importer-selection.png)
 
+You can even provide a custom viewing and acceptance dialog:
+
+![obj](img/obj-importer-dialog.png)
+
+And then the importer generates new stingray assets (unit and material):
+
+![obj](img/demon-bomb-asset.png)
+
+See the [importer extension](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_imports_html) documentation for more information.
+
+- `mithril_components`: this is a plugin containing multiple UI example. All these examples uses the [Mithril](https://mithril.js.org/) web framework. All examples are available through the Developers Menu:
+
+![mithril menu](img/mithril-components-menu.png)
+
+  - `layout` shows how to place ui on screen:
+  
+    ![layout](img/layout.gif)
+  - `list-view` :
+
+    ![layout](img/list-view.png)
+
+  - `tree-view`:
+
+    ![layout](img/tree-view.png)
+
+
+### Thunderstorm
+
+### Level Editing Utilities (PC)
+
+### Flow graph (sebG)
