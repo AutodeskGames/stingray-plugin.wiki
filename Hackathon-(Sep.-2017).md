@@ -1,6 +1,6 @@
-# Getting Started - [How to create a plugin?](https://github.com/AutodeskGames/stingray-plugin#step-1-install-prerequisites)
+# Getting Started - How to create a plugin?
 
-## Step 1. Install prerequisites
+## Step 1 - Install prerequisites
 
 In order to get setup to build the Stingray getting started plugin you'll need [a Git client](https://git-scm.com/) to clone the content of this repository on your computer.
 
@@ -10,11 +10,21 @@ If you want your plug-in to include C/C++ libraries that extend the editor or th
 
 -   [Visual Studio 2015 with Update 3 & Patch KB3165756](https://www.visualstudio.com/downloads/#visual-studio-professional-2015-with-update-3).
 
-## Step 2. Get a developer build of Stingray 1.9
+## Step 2 - Get a developer build of Stingray 1.9
 
 You can find a developer build of Stingray at the following location <http://todo jo box.com>
 
 If you want to build your own version of Stingray you can following the instruction on the README page at this [location](https://git.autodesk.com/gameware/stingray/tree/1.9.1494.0).
+
+## Step 3 - Clone [stingray-plugin](https://github.com/AutodeskGames/stingray-plugin)
+
+Clone this [depot](https://github.com/AutodeskGames/stingray-plugin)!
+
+And follow the setup instructions. 
+
+**TODO JO: provide links for cloning that fits with build version**
+
+## Step 4 - Start hacking!
 
 # Technology Overview
 
@@ -22,16 +32,61 @@ Stingray is an interactive engine (and an editor) allowing a user to author game
 
 ## Documentation resources
 
-- C++ sites
-- JavaScript sites
-- Lua cheat sheet
-- Tutorials
-- Stingray Lua API
+- [Stingray SDK ](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_introduction_html)
+- [Ways to extend stingray](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extensibility_options_html)
+- [Format of the Stingray plugin descriptor](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_define_a_plugin_html)
+
+### Extending the Editor
+  - [Writing an Editor plugin](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_html)
+  - [Development tips when using the editor javascript API](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_development_tips_html)
+
+### Extending the Engine
+  - [Writing a plugin for the engine](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_engine_html)
+  - [Defining a custom Flow Node](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_custom_flow_nodes_html)
+
+### Lua Development 
+- Official [Stingray Lua documentation](http://help.autodesk.com/view/Stingray/ENU/?guid=__lua_ref_index_html)
+- For developping and debugging Lua code (both engine and editor) we suggest you use [Visual Code](https://code.visualstudio.com/) with the [StingrayDebugger](https://marketplace.visualstudio.com/items?itemName=jschmidt42.stingray-debug) extension.
+- Nice Lua [Cheat sheet](https://github.com/lochrist/DocHoliday/blob/master/lua_cheatsheet.md).
+
+
+## Plugins ideas
+TODO ALL: Add plugins ideas
+
 
 ## Sample Applications
-Here are a few plugins example making extending Stingray. You can use these as startup ideas or as tutorials to learn how to build new plugins.
 
-TODO: Mettre lien GitHub de la solution fonctionnel sur 1.9
+Here are a list of already existing plugins and examples that can be used either as tutorials on how to implement some specific workflows or as inspiration.
+
+### Plugin installation
+
+Here are the instruction to install any of the plugins described below:
+
+1- Open Stingray Plugin Manager
+
+![pm](img/plugin-manager-menu.png)
+
+2- Press Add Plugin and navigate to the `stingray-plugin-api-samples/samples` folder and select the `.stingray_project` in one of the plugin folder:
+
+![pm](img/plugin-manager.png)
+
+![pm](img/select-plugin-descriptor.png)
+
+3- See what has been added to Stingray :) Usually, it will be a new menu item in the `Window` menu or a totally new menu in the Main menu toolbar.
+
+![pm](img/thunderstorm-installed.png)
+
+
+### Singray Plugin API Samples
+
+This [repository](https://github.com/AutodeskGames/stingray-plugin-api-samples) contains a lot of different plugin examples. You should download or clone this repository and look at some of the examples.
+
+#### Noteworthy examples
+
+- Viewport Examples
+
+### 
+Other plugins
 
 - (TODO JO) Giphy
 
@@ -50,9 +105,4 @@ TODO: Mettre lien GitHub de la solution fonctionnel sur 1.9
 - (TODO SEB) https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/flow_nodes_sample_plugin
 
 - Viewport extension
-
-## Plugins ideas
-section for participants to better understand the different customers or internal workflows for your product.    Since many participants have a hard time finding an idea or project to work on, a small list will serve as a source of inspiration
-
-TODO seb: Mettre des iédes de plugins
 
