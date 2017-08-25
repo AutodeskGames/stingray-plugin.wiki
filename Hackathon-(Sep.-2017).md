@@ -71,8 +71,12 @@ Stingray is an interactive engine (and an editor) allowing a user to author game
 
 
 ## Plugins ideas
-TODO ALL: Add plugins ideas
 
+| Idea             | Difficulty | Description |
+|:-----------------|:-----------:|:------------|
+| Forge API        | Easy | Wrap the Forge web API into some C and Lua API for Stingray |
+| Load Maya Scene  | Hard | Create a plugin using the OpenMaya API libs to parse and load Maya scene files on the fly. |
+| FMOD integration | Easy | Create an Stingray plugin API wrapper for the FMOD sound library |
 
 ## Sample Applications
 
