@@ -2,18 +2,20 @@
 
 This event is part of the [M&E Hackathons](https://wiki.autodesk.com/pages/viewpage.action?pageId=332940392) and has for goal to increase internal visibility and awareness & evangelize the Autodesk Interactive (Stingray) platform and improve on-boarding user experience for the engine and editor APIs.
 
-## Overview
-Stingray Interactive hackathon – for M&E
+## Overview of Stingray Interactive Hackathon – for M&E
+
 Through this hackathon, participants will get exposure to Stingray’s interactive framework/engine and will learn about the complete pipeline of developing components and plugins, and making them available to users through our store.  
 
 ## Goals
-Are 2-fold:
+Participants are asked to **create a new plugin** for Stingray (editor or engine). 
+
+This will help:
 - Increase the internal visibility and awareness & evangelize the Stingray platform
 - Improve the on-boarding user experience for the Stingray API(s)
 
 ## Audience
 Shotgun, Forge, Stringray, Maya and anyone else interested – this is opened to all
-(note that a rerun of this hackathon will be done in January after AU, for the Live/3dsmax teams)
+(note that a rerun of this hackathon will be done in January after AU, for the Live/3dsmax teams).
 
 ## Schedule
 |Date|Location/Timing|Event|
@@ -34,12 +36,15 @@ Montreal
 ## Remote participation allowed?
 Yes
 
-## Subject matter experts
-Sebastien Phaneuf, Jonathan Schmidt, 
-Rob Surridge? Carlos Carpintero?
 
 ## Recommended Team size
-4
+4 motivated hackers.
+
+For an optimal experience:
+
+- At least 50% of the participants in each team should have knowledge of Javascript, C++ or LUA .
+- Knowledge of Flow, 3ds max, Maya or Stingray are considered assets, but are not mandatory.
+
 
 ## Registration
 To sign up, you need to go to the follwing link <http://TODO.com> and simply add your name to the table below. 
@@ -51,30 +56,91 @@ The projects will be evaluated by our subject matter experts – your peers will
 
 ## Evaluation Criteria
 Your idea will be evaluated on the following criteria
-•	Your code must work and be demo-able (working software)
-•	Innovation in solving a current/future customer challenge
-•	Overall value to Autodesk
+
+- You must 
+- Your code must work and be demo-able (working software)
+- Innovation in solving a current/future customer challenge
+- Overall value to Autodesk
 
 ## Bonus points will be given to teams that:
-•	Upload their project on the plugin store 
-•	Expose a limitation in the API
-•	Integrate with other ADSK technologies or products
-•	Create a very cool idea
+- Upload their project on the plugin store 
+- Expose a limitation in the API
+- Integrate with other ADSK technologies or products
+- Create a very cool idea
 
 ## Prizes and awards
 1500 Applause points will be given to each member of the winning team 
 
 ## Showcase
 All teams will be asked to prepare and upload a 2-3min video on Atube. They will also be asked to do a live presentation to their peers on Sept 15, during our beer & popcorn showcase in the 10 Duke lobby
+
 Remote teams will be able to present through Zoom, unless they have a local representative in Montreal.
 
-# [Getting Started](https://github.com/AutodeskGames/stingray-plugin#step-1-install-prerequisites)
+# FAQ
+
+#### !hat should I use to create a nice video?
+
+TODO karine: Find link used for Forge hackothon
+
+#### !hat if I don't have a team or an idea? Can I participate alone?
+Sure!
+
+#### Do i need working code at the end?
+Yes. No Power Point hackothon allowed.
+
+#### What if I am not an engineer, can I still participate?
+If you can bribe/befriend/coerce an engineer to work with you. The goal of this hackothon is to build a new plugin so there will be a bit of coding involved.
+
+#### Can i still participate if am working remotely?
+Yes, but support will only be available through the slack channel.
+
+
+#  Getting Ready
+
+On Sept 1st Jonathan will be giving a *Getting started* session to all hackathon participants. During this session, you will learn how to setup your machine in preparation for the event, and will get links to sample applications and documentation to familiarize yourself about the API you will be using.
+
+## How do I prepare for the event?
+
+- Attend the getting started session on **Sept 1** – or listen to the recording of that session on [atube](todo karine).
+- Setup your development environment using the *Getting Started* instructions above.
+- Get familiar with the *Documentation Resources*.
+- Join the slack channel
+- Setup your team and plugin idea
+
+## Plugins ideas
+section for participants to better understand the different customers or internal workflows for your product.    Since many participants have a hard time finding an idea or project to work on, a small list will serve as a source of inspiration
+
+TODO seb: Mettre des iédes de plugins
+
+## What happens at the end of day 2?
+
+**All teams are asked to record a video and upload it on Atube**. This video will be shown on the showcase on Friday. Once this is done,  you are done. You simply need to mark your calendar for the Friday event.
+
+**Thursday has been left free intentionally** to provide teams with a bit more time to complete their video and presentation. Coding must stop on the 13th however.
+
+**How do I create my presentation and video?** Use [THIS](todo karine) template as a guide to prepare your presentation and your video. Instructions are embedded in it.
+
+## Subject Matter Experts & Getting Support
+
+### Staying Connected
+A slack channel has been created and will be opened from Sept 1st to Sept 18th. It will be our main communication channel
+
+All participants and SMEs will be invited to join and set it up so as to receive any notifications that are posted.
+
+### Contact info
+- <jonathan.schmidt@autodesk.com>
+- <sebastien.phaneuf@autodesk.com>
+- <karine.roy@autodesk.com>
+- TODO Carlos ou Andrew 
+- TODO Robb
+
+# [How to create a plugin?](https://github.com/AutodeskGames/stingray-plugin#step-1-install-prerequisites)
 
 ## Step 1. Install prerequisites
 
-In order to get setup to build the Stingray getting started plugin you'll need [a Git client](https://git-scm.com/) to clone the contents of this repo to your computer.
+In order to get setup to build the Stingray getting started plugin you'll need [a Git client](https://git-scm.com/) to clone the content of this repository on your computer.
 
-If you want your plug-in to include C/C++ libraries that extend the editor or the engine, you'll also need:
+If you want your plug-in to include C/C++ libraries that extend the editor or the engine, you will also need:
 
 -   [Ruby 2.0 or later](http://rubyinstaller.org).
 
@@ -82,21 +148,24 @@ If you want your plug-in to include C/C++ libraries that extend the editor or th
 
 ## Step 2. Get a developer build of Stingray 1.9
 
-You can find a developer build of Stingray at the following location <http://todo-box.com>
+You can find a developer build of Stingray at the following location <http://todo jo box.com>
 
-If you want to build your own version of Stingray you can following the instruction on the README page at this location https://git.autodesk.com/gameware/stingray/tree/1.9.1494.0.
+If you want to build your own version of Stingray you can following the instruction on the README page at this [location](https://git.autodesk.com/gameware/stingray/tree/1.9.1494.0).
 
-# (TODO SEB) Technology Overview section, in which you will:
+# Technology Overview
 
-describe the product, technology or API you want participants to use
-provide some context ; how does it fit in the Autodesk echo-system? what is it used for?
+Stingray is an interactive engine (and an editor) allowing a user to author games or interactive applications (VR or otherwise). The Stingray Editor supports a flexible plugin API allowing a user to enhance the capability of the editor.
 
-http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_introduction_html
+## Documentation resources
 
+- C++ sites
+- JavaScript sites
+- Lua cheat sheet
+- Tutorials
+- Stingray Lua API
 
-
-# Sample Applications
-in which you will provide 'documented' source code for 2-3 (min) applications. Those will serve as starting point for participants and will speed up their on-boarding process. You can also provide templates, where applicable.
+## Sample Applications
+Here are a few plugins example making extending Stingray. You can use these as startup ideas or as tutorials to learn how to build new plugins.
 
 - (TODO JO) Giphy
 
@@ -114,83 +183,3 @@ TODO: Mettre lien GitHub de la solution fonctionnel sur 1.9
 
 - (TODO SEB) https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/flow_nodes_sample_plugin
 
-# (TODO SEB) Use Cases and Ideas
-section for participants to better understand the different customers or internal workflows for your product.    Since many participants have a hard time finding an idea or project to work on, a small list will serve as a source of inspiration
-
-TODO: Mettre des iédes de plugins
-
-# (TODO SEB) Participants & Teams section, in which you will define:
-
-the target audience for your event
-the skills or knowledge requirements your participants must have, eg: programming or scripting languages, coding experience, ...
-the recommended team size (often ~4 people) and composition (if you need a mix of skills or profiles)
-
-# (TODO SEB) Getting Ready
-
-On sept 1st Jonathan will be giving a ‘getting started’ session to all hackathon participants. During this session, you will learn how to setup your machine in preparation for the event, and will get links to sample applications and documentation to familiarize yourself about the API you will be using.
-
-#### How do I prepare for the event?
-
-- Attend the getting started session on Sept 1 – or listen to the recording
-- Browse through the hackathon WIKI that will be provided to you on that day and follow the getting started instructions
-- Join the slack channel
-- Find your team and idea
-How do I find a project to work on?	Sample applications and projects will be provided on the wiki. You can use this as a source of inspiration to find an idea. You can also reach out to our SMEs, live or through Slack.
-
-#### What happens at the end of day 2?
-All teams are sked to record a video and upload it on Atube. You also need to prepare a presentation for the showcase on the Friday.
-Once this is done,  you are done. You simply need to mark your calendar for the Friday event.
-
-Thursday has been left free intentionally, to provide teams with a bit more time to complete their video and presentation. Coding must stop on the 13th however.
-
-How do I create my presentation and video?	Use THIS template as a guide to prepare your presentation and your video. Instructions are embedded in it.
-
-- C++ sites
-- JavaScript sites
-- Lua cheat sheet
-- Tutorials
-- Stingray Lua API
-
-for your Event section in which you can list all the tasks participants must do prior to participant, for instance:
-setting up your environment
-listening to a video 
-attending an online training or presentation
-reading sections B and C above
-forming their teams (if they need to be formed before the event)
-finding their ideas (if they need to find them before the event)
-connecting to a source repository (eg GitHub) + instructions of what to do with their code at the end? should it be kept local, shared, ....
-
-# Subject Matter Experts & Getting Support
-
-## Staying Connected
-A slack channel has been created and will be opened from Sept 1st to Sept 18th. It will be our main communication channel – all participants and SMEs will be invited to join and set it up so as to receive any notifications that are posted.
-
-## Contact info
-- <jonathan.schmidt@autodesk.com>
-- <sebastien.phaneuf@autodesk.com>
-- <karine.roy@autodesk.com>
-- TODO Carlos ou Andrew 
-- TODO Robb
-
-# FAQ
-
-#### what should I use to create a nice video?
-
-TODO: Find link used for Forge hackothon
-
-#### what if i don't have a team or an idea? can i participate alone?
-Sure!
-
-#### do i need working code at the end?
-Yes
-
-#### what if i am not an engineer, can i still participate?
-If you can find an engineer to work it.
-
-#### if i am remote, can i still participate?
-Yes, but support might be harder to get.
-
-- For an optimal experience, at least 50% of the participants in each team should have knowledge of Javascript, C++ or LUA .
-- Knowledge of Flow, 3ds max, Maya or Stingray are considered assets, but are not mandatory.
-
-_Template: <https://wiki.autodesk.com/display/MELearn/Hackathon+Organization+Kit>_
