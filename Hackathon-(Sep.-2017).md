@@ -16,19 +16,35 @@ You can find an official build of Stingray v1.9.1469 at the following location <
 
 You can also grab a smaller developer build that doesn't include CLIC and all mobile platform engines. This build is ideal if you wish to do everything on PC for PC. Otherwise you should grab the official build above.
 
-[Stingray v1.9.1469 Developer Build](https://autodesk.box.com/shared/static/bd1r595vofq734pvkzocsc3u7uf09wg3.zip) <https://autodesk.box.com/shared/static/bd1r595vofq734pvkzocsc3u7uf09wg3.zip>
+[Stingray v1.9.1469 Developer Build](https://autodesk.box.com/shared/static/bd1r595vofq734pvkzocsc3u7uf09wg3.zip)
 
 If you want to build your own version of Stingray you can following the instruction on the README page at this <https://git.autodesk.com/gameware/stingray/tree/1.9.1494.0>.
 
 ## Step 3 - Clone [stingray-plugin](https://github.com/AutodeskGames/stingray-plugin)
 
-Clone this [depot](https://github.com/AutodeskGames/stingray-plugin)!
+Clone the plugin repo at <https://github.com/AutodeskGames/stingray-plugin>
 
-And follow the setup instructions. 
+> git clone https://github.com/AutodeskGames/stingray-plugin.git MY_PLUGIN_NAME
 
-**TODO JO: provide links for cloning that fits with build version**
+Change `MY_PLUGIN_NAME` for something more interesting, like `forge-plugin`.
+
+Once you have clone your plugin repo into a folder, go into that folder.
+
+> cd MY_PLUGIN_NAME
+
+Once you are in the plugin repo folder, you should be able to make a first build by running:
+
+> ruby make.rb
+
+You can now start your Stingray Editor build and install the plugin at `./plugin/example.stingray_plugin` using the Plugin Manager. For more information please see <http://help.autodesk.com/view/Stingray/ENU/?guid=__stingray_help_plugins_add_remove_plugins_html>.
 
 ## Step 4 - Start hacking!
+
+At this stage, you probably want to rename a few things to give a personality to your plugin. I suggest you look at [how to create a cool plugin demo](https://github.com/AutodeskGames/stingray-plugin/wiki/How-to-create-a-cool-plugin) for how this is done.
+
+Once you renamed a few things, let your creativity and fingers guide your through a wonderful and exciting experience...
+
+_Have fun that is the most important_
 
 # Technology Overview
 
