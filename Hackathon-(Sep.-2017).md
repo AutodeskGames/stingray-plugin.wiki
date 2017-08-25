@@ -125,7 +125,7 @@ This [repository](https://github.com/AutodeskGames/stingray-plugin-api-samples) 
 
 The giphy plugin is a fun plugin that adds to the editor a views to download giphy images from the data giphy web service and allow the user to import them into a project to play them back at runtime on a nice unit resembling to a TV.
 
-![giphy scrneeshot]()
+![TODO giphy scrneeshot](http://TODO.com/j.peg)
 
 Here's the tutorial to create that plugin your self <https://github.com/AutodeskGames/stingray-plugin/wiki/How-to-create-a-cool-plugin>.
 
@@ -145,26 +145,19 @@ Render HTML5 views in Stingray. The engine plugin uses [CEF](https://bitbucket.o
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23341459/144ed0c2-fc16-11e6-8707-c3857a3e4644.png)
 
-- Viewport Examples
+#### TODO: Viewport Examples
 
-### 
-Other plugins
+#### TODO: Jo Massot: Git
 
-- (TODO JO) Giphy
+#### TODO: SEB Thunderstorm
 
-- Jo Massot: Git
-
-- (TODO SEB) Thunderstorm
-
-* [Stingray Clouds](https://github.com/greje656/clouds) 
+#### TODO: [Stingray Clouds](https://github.com/greje656/clouds) 
 
   <img src="https://github.com/greje656/clouds/blob/master/thumbnail.png" width="64">
 
-- (TODO PC) Level editing utilities
+#### TODO: PC Level editing utilities
 
-  TODO: Test sur 1.9
+#### TODO: SEB https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/flow_nodes_sample_plugin
 
-- (TODO SEB) https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/flow_nodes_sample_plugin
-
-- Viewport extension
+#### TODO: Viewport extension
 
