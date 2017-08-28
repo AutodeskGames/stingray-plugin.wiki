@@ -650,9 +650,9 @@ Each time we'll be modifying a source file, the TS compiler will re-transpile ev
 
 ## Download and extract GIF frames
 
-Now that we have a way to list Giphy it would be nice if we could take a Giphy,
- save it locally and extract all its frame as PNG files to we could import them
- as texture in Stingray. We want this process to be as fast as possible, that said,
+Now that we have a way to list Giphy, it would be nice if we could take a Giphy,
+ save it locally and extract all its frame as PNG files so we can import them
+ as textures in Stingray. We want this process to be as fast as possible, that said,
  we'll create a native plugin extension using C++ to do so.
 
 We'll be using stb to load GIF and save all frames as individual PNG files.
