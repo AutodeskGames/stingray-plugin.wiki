@@ -3,6 +3,7 @@
 -   Skills: C/C++ and JavaScript
 -   Ruby 2.0 or later: <http://rubyinstaller.org>.
     -   Rubygems SSL fix (if needed): <http://guides.rubygems.org/ssl-certificate-update>
+-   [Node 6.11.2 LTS or later](https://nodejs.org/en/).
 -   Git client: <https://git-scm.com/>
 -   Visual Studio 2015 with Update 3 & Patch KB3165756
 -   Roll your sleeves and some willingness...
