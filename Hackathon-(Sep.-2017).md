@@ -161,21 +161,21 @@ Render HTML5 views in Stingray. The engine plugin uses [CEF](https://bitbucket.o
 - CEF integration in the engine
 - RenderMeshAPI
 
-### Singray Plugin API Samples
+## Singray Plugin API Samples
 
-This [repository](https://github.com/AutodeskGames/stingray-plugin-api-samples) contains a lot of different plugin examples. You should download or clone this repository and look at some of the examples.
+This [repository](https://github.com/AutodeskGames/stingray-plugin-api-samples) contains a lot of different plugin examples covering most of the extensions systems of Stingray. Here are a few notable examples part of this repository:
 
-#### Viewport extension plugin
+### [Viewport extension plugin](https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/viewport_extension)
 
-This [example](https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/viewport_extension) showcase how to create an editor tool with an embedded viewport. You can code all the viewport interaction using the Lua API.
+This example showcases how to create an editor tool with an embedded viewport. You can code all the viewport interaction using the Lua API.
 
 ![vp](img/viewport-extension.png)
 
 See the [viewport extension](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_viewports_html) documentation for more information.
 
-#### Mesh Import plugin
+### [Mesh Import plugin](https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/mesh_import)
 
-This [example](https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/mesh_import) shows how to create a custom Stingray Importer. You will be able to add a new file extension support. This example adds support for `.obj` file.
+This example shows how to create a custom Stingray Importer. You will be able to add a new file extension support. This example adds support for `.obj` file.
 
 ![obj](img/obj-importer-selection.png)
 
@@ -187,12 +187,14 @@ And then the importer generates new stingray assets (unit and material):
 
 ![obj](img/demon-bomb-asset.png)
 
-See the [importer extension](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_imports_html) documentation for more information.
 
-Understanding the [action](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_actions_html) system will help creating custom importer workflow as well.
+#### Topics covered by the plugin
+- [Importer extension](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_imports_html)
+- Understanding the [action](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_actions_html) system will help creating custom importer workflow as well.
+- How to create a new dialog [tool panel](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_views_and_dialogs_html)
 
 
-#### Mithril components
+### Mithril components
 This is a [plugin](https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/mithril_components) containing multiple UI example. All these examples uses the [Mithril](https://mithril.js.org/) web framework. All examples are available through the Developers Menu:
 
 ![mithril menu](img/mithril-components-menu.png)
@@ -200,6 +202,9 @@ This is a [plugin](https://github.com/AutodeskGames/stingray-plugin-api-samples/
   - `layout` shows how to place ui on screen:
   
     ![layout](img/layout.gif)
+
+    More documentation on layout can be found [here](http://help-staging-beta.autodesk.com/view/Stingray/ENU/?guid=__interactive_help_sdk_help_extend_editor_mihtril_layouts_html).
+
   - `list-view` :
 
     ![list](img/list-view.png)
@@ -214,7 +219,7 @@ This is a [plugin](https://github.com/AutodeskGames/stingray-plugin-api-samples/
 This [plugin](https://git.autodesk.com/phaneus/stingray-thunderstorm) shows how to connect using a web socket API to the Autodesk Thunderstorm service which can be used to execute scripts that will generate arbitray shapes. The plugin will create a new stingray unit out of those shapes and you will be able to use those shapes in Stingray level.
 
 #### Topics covered by the plugin
-- Property editor (see official [doc](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_property_editor_usage_html))
+- Property editor (see official [documentation](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_property_editor_usage_html))
 - Websocket communication
 - Exporting a `.unit` and `.material` and `.bsi`
 - Triggering compilation
