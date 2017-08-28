@@ -642,6 +642,12 @@ At this point we should be seeing something like:
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23757233/34c25094-04b4-11e7-8b64-43b908e92993.png)
 
+Also, at this point you might be tired to always re-transpile your JS sources into JS source, so let start a watcher to do it for us:
+
+> ./node_modules/typescript/bin/tsc -p editor/typescript/tsconfig.json -w
+
+Each time we'll be modifying a source file, the TS compiler will re-transpile everything for us.
+
 ## Download and extract GIF frames
 
 Now that we have a way to list Giphy it would be nice if we could take a Giphy,
