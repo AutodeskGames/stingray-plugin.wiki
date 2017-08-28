@@ -135,6 +135,15 @@ You can also take a peek at this GitHub repo that did the job for you to assembl
 
 <https://github.com/jschmidt42/giphy-plugin>
 
+#### Topics covered by the plugin
+- How to create a new editor [tool panel](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_views_and_dialogs_html)
+- How to fetch data from a remote server
+- How to create an [engine plugin](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_engine_html)
+- Setup a custom material to display on a unit
+- How to integrate STB to read an image
+- RenderMeshAPI
+
+
 ### HTML5
 
 Render HTML5 views in Stingray. The engine plugin uses [CEF](https://bitbucket.org/chromiumembedded/cef) to render HTML5 content to texture buffers. Once the texture buffers are generated, the render resource is assigned to the view's material `html5_texture` slot.
@@ -147,19 +156,26 @@ Render HTML5 views in Stingray. The engine plugin uses [CEF](https://bitbucket.o
 
 ![image](https://cloud.githubusercontent.com/assets/4054655/23341459/144ed0c2-fc16-11e6-8707-c3857a3e4644.png)
 
+#### Topics covered by the plugin
+- How to create an [engine plugin](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_engine_html)
+- CEF integration in the engine
+- RenderMeshAPI
+
 ### Singray Plugin API Samples
 
 This [repository](https://github.com/AutodeskGames/stingray-plugin-api-samples) contains a lot of different plugin examples. You should download or clone this repository and look at some of the examples.
 
-#### Noteworthy examples
+#### Viewport extension plugin
 
-- `viewport_extension` : this example showcase how to create an editor tool with an embedded viewport. You can code all the viewport interaction using the Lua API.
+This [example](https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/viewport_extension) showcase how to create an editor tool with an embedded viewport. You can code all the viewport interaction using the Lua API.
 
 ![vp](img/viewport-extension.png)
 
 See the [viewport extension](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_viewports_html) documentation for more information.
 
-- `mesh_import` : this example shows how to create a custom Stingray Importer. You will be able to add a new file extension support. This example adds support for `.obj` file.
+#### Mesh Import plugin
+
+This [example](https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/mesh_import) shows how to create a custom Stingray Importer. You will be able to add a new file extension support. This example adds support for `.obj` file.
 
 ![obj](img/obj-importer-selection.png)
 
@@ -173,7 +189,11 @@ And then the importer generates new stingray assets (unit and material):
 
 See the [importer extension](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_imports_html) documentation for more information.
 
-- `mithril_components`: this is a plugin containing multiple UI example. All these examples uses the [Mithril](https://mithril.js.org/) web framework. All examples are available through the Developers Menu:
+Understanding the [action](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_plugin_extensions_actions_html) system will help creating custom importer workflow as well.
+
+
+#### Mithril components
+This is a [plugin](https://github.com/AutodeskGames/stingray-plugin-api-samples/tree/master/samples/mithril_components) containing multiple UI example. All these examples uses the [Mithril](https://mithril.js.org/) web framework. All examples are available through the Developers Menu:
 
 ![mithril menu](img/mithril-components-menu.png)
 
@@ -182,15 +202,33 @@ See the [importer extension](http://help.autodesk.com/view/Stingray/ENU/?guid=__
     ![layout](img/layout.gif)
   - `list-view` :
 
-    ![layout](img/list-view.png)
+    ![list](img/list-view.png)
 
   - `tree-view`:
 
-    ![layout](img/tree-view.png)
+    ![tree](img/tree-view.png)
 
 
 ### Thunderstorm
 
-### Level Editing Utilities (PC)
+This [plugin](https://git.autodesk.com/phaneus/stingray-thunderstorm) shows how to connect using a web socket API to the Autodesk Thunderstorm service which can be used to execute scripts that will generate arbitray shapes. The plugin will create a new stingray unit out of those shapes and you will be able to use those shapes in Stingray level.
 
-### Flow graph (sebG)
+#### Topics covered by the plugin
+- Property editor (see official [doc](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_extend_editor_property_editor_usage_html))
+- Websocket communication
+- Exporting a `.unit` and `.material` and `.bsi`
+- Triggering compilation
+
+### Flow graph
+
+This [plugin](https://git.autodesk.com/grenies/stingray-flow-sample) showcases how to create a new Flow node (using the engine SDK) and make this node available to the Flow Editor.
+
+- The engine flow node code is located in the folder `engine`.
+- Everything you need to setup in the editor is in the folder `plugin`.
+- You will need to run `ruby make.rb` at the root of the plugin to build and package everything.
+
+![flow](https://raw.git.autodesk.com/grenies/stingray-flow-sample/master/img/graph_example.png?token=AAACY6fpBGOrTI42-WNL6HDK2-DdSeanks5ZrYlywA%3D%3D)
+
+#### Topics covered by the plugin
+- Creating a runtime [flow node](http://help.autodesk.com/view/Stingray/ENU/?guid=__sdk_help_custom_flow_nodes_html)
+- Adding flow definition to make the node is available in the editor.
