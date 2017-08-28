@@ -81,7 +81,7 @@ author = {
     company = "Autodesk Inc."
     url = "http://giphy.com"
 }
-keywords = ["stingray", "plugin", "example"]
+keywords = ["autodesk", "stingray", "plugin", "example"]
 
 // Define plugin thumbnail
 //thumbnail = "sample_project/thumbnail.png"
@@ -137,7 +137,7 @@ extensions = {
 //
 platforms = ["win64"]
 dependencies = {
-    "stingray" = ">=1.8.0"
+    "stingray" = "~1.9.0"
 }
 ```
 
