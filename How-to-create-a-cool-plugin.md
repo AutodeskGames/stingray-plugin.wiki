@@ -185,6 +185,79 @@ For our plugin will want to do:
 6. Since I want to render those Giphy in game too, we'll be doing a Giphy engine plugin that compiles, renders and playback those awesome GIFs.
 7. To finish, we'll be creating a project template to allow a user to quickly create new project from our Giphy integration.
 
+# TS/JS setup
+
+Since we'll be using JavaScript instead of TypeScript for this demo, we'll need to change a few things in our `tsconfig.json` configuration.
+
+#### `editor/typescript/tsconfig.json`
+```json
+{
+    "compilerOptions": {
+        "target": "es6",
+        "module": "amd",
+        "moduleResolution": "node",
+        "noImplicitAny": false,
+        "noImplicitReturns": true,
+        "noUnusedLocals": true,
+        "removeComments": true,
+        "preserveConstEnums": true,
+        "alwaysStrict": true,
+        "allowJs": true,
+        "checkJs": false,
+
+        "types": [
+            "requirejs"
+        ],
+        "typeRoots": [
+            "node_modules/@types"
+        ],
+
+        "sourceMap": true,
+        "baseUrl": "./",
+        "rootDir": "./",
+        "outDir": "../../plugin"
+    },
+
+    "include": [
+        "../../stingray_sdk/editor_foundation/types.d.ts",
+        "../../stingray_sdk/editor_foundation/stingray.d.ts",
+        "**/*.ts",
+        "**/*.js"
+    ],
+
+    "exclude": [
+        "node_modules"
+    ]
+}
+
+#### `cmake/CMakeMacros.cmake`
+
+Include JS files in typecript project generation
+
+```cmake
+# Defines TypeScript projects to be compiled
+macro(add_typescript_project target source_dir tsconfig)
+	set(files ${ARGN})
+
+	set(TYPESCRIPT_EXTS "*.ts" ".js" "*.json" "*.html" "*.css" "*.stingray_plugin")
+	find_source_files_of_type("${TYPESCRIPT_EXTS}" files ${source_dir})
+
+	set(tsp "${source_dir}/${tsconfig}")
+	message("-- Generating typescript project ${tsp}...")
+
+	set (tsp_stamp "${CMAKE_CURRENT_BINARY_DIR}/${target}.ts.stamp")
+	add_custom_command(
+		OUTPUT ${tsp_stamp}
+		COMMAND "node" ./node_modules/typescript/bin/tsc -p ${tsp} --noEmitOnError --listEmittedFiles
+		COMMAND ${CMAKE_COMMAND} -E touch ${tsp_stamp}
+		WORKING_DIRECTORY "${REPOSITORY_DIR}"
+		DEPENDS ${files}
+		COMMENT "Compiling typescript project ${tsp}")
+
+	add_custom_target(${target} ALL DEPENDS ${tsp_stamp} SOURCES ${files})
+endmacro()
+```
+
 # Giphy Viewer
 
 Ok, we have our plugin descriptor ready for business. Now lets start by creating a simple Giphy viewer.
