@@ -921,7 +921,7 @@ saveGiphy (giphy, folder) {
  */
 extractFrames (filePath) {
     // Dynamically load the native plugin DLL
-    const nativePluginDllPath = require.toUrl('giphy/binaries/editor/win64/dev/editor_plugin_w64_dev.dll');
+    const nativePluginDllPath = require.toUrl('@giphy/binaries/editor/win64/dev/editor_plugin_w64_dev.dll');
     if (!stingray.fs.exists(nativePluginDllPath))
         throw new Error('Giphy editor native plugin does not exists at `' + nativePluginDllPath + '`. Was it compiled?');
     let pluginId = stingray.loadNativeExtension(nativePluginDllPath);
