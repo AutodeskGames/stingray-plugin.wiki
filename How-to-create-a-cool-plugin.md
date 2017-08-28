@@ -965,9 +965,9 @@ version = "1.9.0.0"
 
 Everyone love thumbnails, let's get a thumbnail for this project:
 
-https://autodesk.box.com/shared/static/glpcw8ig954iwfju42n6fxwmcnajusic.png
+<https://draoqiiudbn5q.cloudfront.net/hackathon/thumbnail.png>
 
-![thumbnail.png](https://autodesk.box.com/shared/static/glpcw8ig954iwfju42n6fxwmcnajusic.png)
+![thumbnail.png](https://draoqiiudbn5q.cloudfront.net/hackathon/thumbnail.png)
 
 Save that thumbnail in `plugin/sample_project`
 
@@ -986,7 +986,9 @@ So we want to create a TV unit to show these funny Giphy.
 
 First, create a sub folder `giphy_resources` under `plugin/sample_project`.
 
-Drag this [FBX](https://autodesk.box.com/s/t8u631jdpuksxkfofj2byir6lzc64cot) in `giphy_resources`.
+Drag this [FBX](https://draoqiiudbn5q.cloudfront.net/hackathon/giphy_tv.fbx) in `giphy_resources`.
+
+<https://draoqiiudbn5q.cloudfront.net/hackathon/giphy_tv.fbx>
 
 Let's add some unit script data in order to be able to edit some field in the editor for this resource in the editor. Open the `.unit` file that was added when we dragged the FBX file in your text editor. Add the following:
 
@@ -1116,9 +1118,10 @@ imports = [
 
 Reload the editor views and drag an GIF from your file explorer. See now it works.
 
-So try again, import this [gif](https://autodesk.box.com/s/ikr47v2v5dubh8a55dtel5awgkqbmoz7) in `giphy_resources`.
+So try again, import this [gif](https://draoqiiudbn5q.cloudfront.net/hackathon/stingray.gif) in `giphy_resources`.
 
-![gif](https://autodesk.box.com/shared/static/ikr47v2v5dubh8a55dtel5awgkqbmoz7.gif)
+![gif](https://draoqiiudbn5q.cloudfront.net/hackathon/stingray.gif)
+<https://draoqiiudbn5q.cloudfront.net/hackathon/stingray.gif>
 
 But we do not see it in the asset browser by default?
 
