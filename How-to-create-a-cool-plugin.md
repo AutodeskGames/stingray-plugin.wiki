@@ -190,6 +190,7 @@ For our plugin will want to do:
 Since we'll be using JavaScript instead of TypeScript for this demo, we'll need to change a few things in our `tsconfig.json` configuration.
 
 #### `editor/typescript/tsconfig.json`
+
 ```json
 {
     "compilerOptions": {
@@ -229,6 +230,7 @@ Since we'll be using JavaScript instead of TypeScript for this demo, we'll need 
         "node_modules"
     ]
 }
+```
 
 #### `cmake/CMakeMacros.cmake`
 
