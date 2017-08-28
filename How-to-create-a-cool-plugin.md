@@ -1663,6 +1663,17 @@ Let's do a final build:
 
 > SUCCESSFULLY COMPLETED!
 
+# Screenshots
+
+## Project template to create many Giphy sample projects
+![image](https://user-images.githubusercontent.com/4054655/29778316-f3064f24-8bdc-11e7-87b8-781d854b8f23.png)
+
+## Giphy Viewer
+![image](https://user-images.githubusercontent.com/4054655/29778480-88ae599a-8bdd-11e7-97d1-73e4dc86a7a8.png)
+
+## Engine runtime playing gifs
+![image](https://user-images.githubusercontent.com/4054655/29778364-1fdf54be-8bdd-11e7-99ba-e8b15f053927.png)
+
 # What have we seen?
 - [ ] Plugin descriptor (.plugin)
 - [ ] Build system included.
